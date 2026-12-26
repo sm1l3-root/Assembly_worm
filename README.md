@@ -2,8 +2,8 @@ this is a little side project of mine for studying the final exam of assembly le
 and after if program detects a removable drive that plugged in to the computer then it copies itself on to this removeable drive and try to worm out itself :)
 
 compiling command
-----------------------------------------------------
-  if ml64 is installed in your system then :
 
+  if ml64 is installed in your system then :
+----------------------------------------------------
   ml64 /c worm.asm && cl worm.cpp worm.obj kernel32.lib && worm.exe
 ----------------------------------------------------
