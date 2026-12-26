@@ -4,6 +4,6 @@ and after if program detects a removable drive that plugged in to the computer t
 compiling command
 
   if ml64 is installed in your system then :
-----------------------------------------------------
-  ml64 /c worm.asm && cl worm.cpp worm.obj kernel32.lib && worm.exe
-----------------------------------------------------
+
+ ' ml64 /c worm.asm && cl worm.cpp worm.obj kernel32.lib && worm.exe '
+
