@@ -4,7 +4,7 @@ driveRoot byte "A:\", 0
 foundAny  byte 0
 foundMsg  byte "Removable drive is found: %s", 10, 0
 noneMsg   byte "Removable is not able to find.", 10, 0
-srcPath byte    "listing1-6.exe", 0
+srcPath byte    "worm.exe", 0
 dstPath byte "A:\worm.exe", 0
 okMsg   byte    "worm is copied itself into the drive.", 10, 0
 errMsg  byte    "worm is not able to copy itself to the drive", 10, 0
