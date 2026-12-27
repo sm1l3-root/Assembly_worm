@@ -7,3 +7,10 @@ compiling command
 
  ```ml64 /c worm.asm && cl worm.cpp worm.obj kernel32.lib && worm.exe ```
 
+for future development features:
+    file mitigation
+    process injection
+    network discovery
+    smb password spray for jumping through network
+    stegonographyc cloneing 
+    
